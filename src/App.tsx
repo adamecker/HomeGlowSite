@@ -245,6 +245,13 @@ const App = () => {
                     <Github className="w-5 h-5" /> Star on GitHub
                   </a>
                 </div>
+                <p className="mt-5 text-zinc-500">
+                  Not ready to install anything?{' '}
+                  <a href="https://demo.homeglow.dev" target="_blank" rel="noreferrer" className="font-semibold text-blue-800 hover:text-blue-950 underline underline-offset-4">
+                    Try the live demo first
+                  </a>{' '}
+                  — it's a sample household you can tap around in.
+                </p>
                 
                 {/* 
                 <div className="mt-12 flex items-center gap-6 text-zinc-400">
@@ -492,10 +499,19 @@ const App = () => {
                       />
                       <p className="text-3xl font-bold mb-4">Self-Hosted Freedom.</p>
                       <p className="text-zinc-500">Deploy in minutes with Docker Compose.</p>
-                      <div className="mt-10 p-4 bg-zinc-800 rounded-2xl font-mono text-xs text-yellow-400 border border-zinc-700 text-left break-all select-all">
-                        wget https://raw.githubusercontent.com/jherforth/HomeGlow/main/docker-compose.yml<br />
+                      <p className="mt-8 text-xs font-bold tracking-widest uppercase text-zinc-500">For Docker / tech-savvy users</p>
+                      <div className="mt-3 p-4 bg-zinc-800 rounded-2xl font-mono text-xs text-yellow-400 border border-zinc-700 text-left break-all select-all">
+                        curl -O https://raw.githubusercontent.com/jherforth/HomeGlow/main/docker-compose.yml<br />
                         docker compose up -d
                       </div>
+                      <a
+                        href="https://github.com/jherforth/HomeGlow/blob/main/docs/guides/first-time-setup.md"
+                        target="_blank"
+                        rel="noreferrer"
+                        className="mt-5 inline-flex items-center gap-2 text-yellow-400 hover:text-yellow-300 font-semibold"
+                      >
+                        Never used a terminal? Follow the plain-English setup guide <ArrowRight className="w-4 h-4" />
+                      </a>
                       <p className="text-zinc-500 mt-8">Deploy a container with Proxmox.</p>
                       <div className="mt-4 p-4 bg-zinc-800 rounded-2xl font-mono text-xs text-yellow-400 border border-zinc-700 text-left break-all select-all">
                         bash -c "$(curl -fsSL https://raw.githubusercontent.com/jherforth/HomeGlow/main/proxmox/install-homeglow.sh)"
@@ -544,6 +560,14 @@ const App = () => {
                       skylight: '$79/yr', 
                       hearth: '$108/yr', 
                       cozyla: '$0 - $80/yr',
+                      highlight: true 
+                    },
+                    { 
+                      name: 'Chore Stars, Meals & Photos', 
+                      home: 'Included, Free', 
+                      skylight: 'Plus Subscription', 
+                      hearth: 'Subscription', 
+                      cozyla: 'Subscription',
                       highlight: true 
                     },
                     { 
